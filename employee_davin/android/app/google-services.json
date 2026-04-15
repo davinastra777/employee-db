@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "427688415511",
+    "firebase_url": "https://employee-db-cddbf-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "employee-db-cddbf",
+    "storage_bucket": "employee-db-cddbf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:427688415511:android:db9206291dd2af49a2e752",
+        "android_client_info": {
+          "package_name": "com.example.employee_davin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3b-h9-ZnmpQvEeNpvlX4C9DA-_J-AryY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
